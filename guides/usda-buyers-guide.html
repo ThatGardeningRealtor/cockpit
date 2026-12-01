@@ -1,102 +1,263 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>USDA Home Buyer Guide — That Gardening Realtor</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USDA Home Buyer Guide | That Gardening Realtor</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F0EBE1;color:#1a1008;padding:0}
-.hdr{background:linear-gradient(135deg,#1E1208,#2E4A30);padding:28px 20px 24px;color:white;text-align:center}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F0EBE1;color:#1a1008}
+img{max-width:100%;display:block}
+a{color:#2E7D32}
+.hero{background:#1E1208;color:#fff}
+.hero img{width:100%;height:250px;object-fit:cover;object-position:center 55%}
+.hero-copy{padding:18px 16px 28px;text-align:center}
 .hdr-badge{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8FB892;margin-bottom:8px}
-.hdr-title{font-size:26px;font-weight:900;color:white;margin-bottom:6px}
-.hdr-sub{font-size:13px;color:#B8D8B0;line-height:1.6}
-.wrap{max-width:680px;margin:0 auto;padding:20px 16px}
-.sec{background:white;border-radius:12px;padding:18px;margin-bottom:14px}
+.hero-copy h1{font-size:26px;font-weight:900;line-height:1.15;margin-bottom:8px}
+.hero-copy p{font-size:14px;color:#B8D8B0;line-height:1.5;max-width:400px;margin:0 auto}
+.wrap{max-width:920px;margin:0 auto;padding:16px 16px 28px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-20px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:12px;padding:16px 10px 14px;text-align:center;box-shadow:0 6px 18px rgba(30,18,8,.08)}
+.stat b{display:block;font-size:24px;font-weight:900;color:#2E7D32;line-height:1.1;margin-bottom:4px}
+.stat span{display:block;font-size:11px;font-weight:600;color:#7A6A58;line-height:1.35}
+.sec{background:#fff;border-radius:12px;padding:18px 16px;margin-top:14px}
 .sec-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#6B8E6E;margin-bottom:12px}
-h3{font-size:15px;font-weight:800;color:#1a1008;margin:14px 0 8px}
-h3:first-child{margin-top:0}
-p{font-size:13px;color:#4a3828;line-height:1.7;margin-bottom:8px}
-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:8px}
-th{background:#2E4A30;color:white;padding:8px 10px;text-align:left;font-weight:700}
-td{padding:8px 10px;border-bottom:1px solid #f0ebe1;vertical-align:top}
-tr:last-child td{border-bottom:none}
-.highlight{background:#e8f5e4;border-radius:10px;padding:14px;margin-bottom:10px;border-left:4px solid #2E7D32}
-.highlight strong{color:#1a1008}
-.highlight p{margin:0;font-size:13px;color:#2E4A30}
-.flag{background:#fff8e1;border-radius:10px;padding:14px;border-left:4px solid #D4A847}
-.flag p{margin:0;font-size:12px;color:#7A6A58}
+.checks{display:grid;grid-template-columns:1fr;gap:10px}
+.check{border:1px solid #efe6d8;border-radius:12px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.icon{width:44px;height:44px;border-radius:50%;background:#e8f5e4;color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800}
+.check h3{font-size:15px;font-weight:800;margin:2px 0 4px}
+.check p{font-size:13px;color:#4a3828;line-height:1.5}
+.btn{display:inline-block;background:#2E7D32;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;margin-top:8px}
+.timeline{list-style:none}
+.timeline li{display:grid;grid-template-columns:36px 1fr;gap:12px;position:relative;padding-bottom:14px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:#d7e6d6}
+.num{width:36px;height:36px;border-radius:50%;background:#2E4A30;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.timeline strong{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.timeline span{display:block;font-size:12px;color:#7A6A58;margin-top:2px}
+.example{padding:0;overflow:hidden}
+.example img{width:100%;height:200px;object-fit:cover;object-position:center 60%}
+.example-body{padding:16px}
+.example h2{font-size:18px;font-weight:900;margin-bottom:4px}
+.where{font-size:13px;font-weight:700;color:#2E4A30;margin-bottom:8px}
+.example p{font-size:13px;color:#4a3828;line-height:1.5;margin-bottom:8px}
+.math{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0 8px}
+.math div{background:#e8f5e4;border-radius:10px;padding:10px 8px;text-align:center}
+.math b{display:block;font-size:22px;font-weight:900;color:#2E7D32}
+.math span{font-size:11px;font-weight:600;color:#4a3828}
+.note{font-size:11px;color:#7A6A58;line-height:1.5}
+.quiz .q{font-size:14px;font-weight:700;margin:12px 0 8px}
+.quiz .q:first-of-type{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:1px solid #d7cbb8;background:#fff;border-radius:20px;padding:8px 14px;font-size:13px;font-weight:700;color:#1a1008;cursor:pointer}
+.opts button[aria-pressed="true"]{background:#2E7D32;border-color:#2E7D32;color:#fff}
+.opts button:focus{outline:2px solid #2E7D32;outline-offset:2px}
+.result{display:none;margin-top:14px;border-radius:10px;padding:14px;background:#e8f5e4}
+.result.show{display:block}
+.result p{font-size:13px;color:#2E4A30;line-height:1.55;margin:0}
+details{background:#fff;border-radius:12px;margin-top:10px;padding:4px 16px}
+details summary{cursor:pointer;font-size:14px;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";color:#2E7D32;font-size:20px;font-weight:700;line-height:1}
+details[open] summary:after{content:"×"}
+details p,details li{font-size:13px;color:#4a3828;line-height:1.55;margin-bottom:8px}
+details ul{margin:0 0 8px 18px}
 .cta{background:#1E1208;border-radius:12px;padding:20px;text-align:center;margin-top:14px}
 .cta p{color:#B8D8B0;font-size:13px;margin-bottom:10px}
 .cta a{display:inline-block;background:#2E7D32;color:white;padding:12px 24px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
-li{font-size:13px;color:#4a3828;line-height:1.8;margin-left:18px}
+.foot{text-align:center;margin-top:16px;font-size:11px;color:#9a8a78;line-height:1.6}
+@media (min-width:700px){
+  .hero{display:grid;grid-template-columns:1.15fr 1fr;min-height:420px}
+  .hero img{height:100%;min-height:420px}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center;text-align:left;padding:36px 32px}
+  .hero-copy p{margin:0;font-size:16px;max-width:360px}
+  .hero-copy h1{font-size:36px}
+  .wrap{padding:20px 24px 36px}
+  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
+  .stat b{font-size:26px}
+  .checks{grid-template-columns:1fr 1fr}
+  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+  .timeline li{display:grid;grid-template-columns:36px 1fr;align-items:center;padding:8px 0}
+  .timeline li:before{display:none}
+  .num{margin:0}
+  .timeline strong{margin-top:0}
+  .example{display:grid;grid-template-columns:1.05fr 1fr}
+  .example img{height:100%;min-height:300px}
+  .math{grid-template-columns:repeat(3,1fr)}
+}
 </style>
 </head>
 <body>
-<div class="hdr">
-  <div class="hdr-badge">Zero Down · Suburban SA</div>
-  <div class="hdr-title">🌱 USDA Home Buyer Guide</div>
-  <div class="hdr-sub">Buy a home in eligible suburban San Antonio areas<br>with zero down payment.</div>
+<div class="hero">
+  <img src="https://thatgardeningrealtor.github.io/cockpit/newsletter/vol15/vol15-devine.jpg" width="819" height="614" alt="Renovated home on 3.62 acres in Devine, with wildflowers in the yard">
+  <div class="hero-copy">
+    <div class="hdr-badge">Zero Down · Around San Antonio</div>
+    <h1>USDA Home Buyer Guide</h1>
+    <p>Buy a home in an eligible area with zero down, for buyers who qualify.</p>
+  </div>
 </div>
+
 <div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>$0 down</b><span>For those who qualify</span></div>
+    <div class="stat"><b>$122,800</b><span>Limit for 1 to 4 people in the home</span></div>
+    <div class="stat"><b>1% fee</b><span>Can be rolled into the loan</span></div>
+    <div class="stat"><b>30 to 45 days</b><span>Typical time to close</span></div>
+  </div>
 
-<div class="highlight">
-  <strong>The Short Version</strong>
-  <p>USDA loans let eligible buyers purchase a home with zero down payment, lower rates than conventional, and fixed monthly payments — in eligible rural and suburban areas surrounding San Antonio. Many SA suburbs qualify.</p>
-</div>
+  <div class="sec">
+    <div class="sec-title">Do I Qualify?</div>
+    <div class="checks">
+      <div class="check">
+        <div class="icon" aria-hidden="true">1</div>
+        <div>
+          <h3>The address</h3>
+          <p>Has to be in a USDA eligible area. Check the exact address, not the city or ZIP.</p>
+          <a class="btn" href="https://eligibility.sc.egov.usda.gov" target="_blank" rel="noopener">Check the USDA map</a>
+        </div>
+      </div>
+      <div class="check">
+        <div class="icon" aria-hidden="true">2</div>
+        <div>
+          <h3>Income</h3>
+          <p>$122,800 for 1 to 4 people in the home. $162,100 for 5 to 8. Every adult who will live there counts.</p>
+        </div>
+      </div>
+      <div class="check">
+        <div class="icon" aria-hidden="true">3</div>
+        <div>
+          <h3>Credit</h3>
+          <p>No USDA minimum. Most lenders want 640+ for automated approval. Lower scores can get a manual review.</p>
+        </div>
+      </div>
+      <div class="check">
+        <div class="icon" aria-hidden="true">4</div>
+        <div>
+          <h3>Your home</h3>
+          <p>It has to be your primary residence. No rentals or weekend places.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Two Types of USDA Loans</div>
-  <h3>1. USDA Guaranteed Loan</h3>
-  <p>Offered through private lenders. USDA guarantees the loan — lender takes less risk and passes savings to you. This is the most common type most buyers will use. Income limits apply.</p>
-  <h3>2. USDA Direct Loan</h3>
-  <p>Funded directly by the USDA — not a private lender. For very low-income individuals and families. Even more flexible terms. Current rate: <strong>5.00%</strong> fixed.</p>
-</div>
+  <div class="sec">
+    <div class="sec-title">How It Works</div>
+    <ol class="timeline">
+      <li><div class="num">1</div><div><strong>Talk to a USDA approved lender</strong></div></li>
+      <li><div class="num">2</div><div><strong>Check the address</strong></div></li>
+      <li><div class="num">3</div><div><strong>Income check</strong></div></li>
+      <li><div class="num">4</div><div><strong>Go under contract</strong><span>Plan 30 to 45 days</span></div></li>
+      <li><div class="num">5</div><div><strong>Appraisal</strong></div></li>
+      <li><div class="num">6</div><div><strong>Underwriting</strong></div></li>
+      <li><div class="num">7</div><div><strong>USDA final review</strong><span>About 4 business days now</span></div></li>
+      <li><div class="num">8</div><div><strong>Close and get the keys</strong></div></li>
+    </ol>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Benefits</div>
-  <table>
-    <tr><th>Benefit</th><th>What It Means for You</th></tr>
-    <tr><td><strong>Zero Down Payment</strong></td><td>100% financing — no savings required for down payment</td></tr>
-    <tr><td><strong>Lower Interest Rates</strong></td><td>Typically below conventional loan rates</td></tr>
-    <tr><td><strong>Fixed Rate</strong></td><td>Your payment stays the same every month</td></tr>
-    <tr><td><strong>Affordable Payments</strong></td><td>Longer terms + zero down = lower monthly cost</td></tr>
-  </table>
-</div>
+  <div class="sec example">
+    <img src="https://thatgardeningrealtor.github.io/cockpit/newsletter/vol15/vol15-devine.jpg" width="819" height="614" alt="181 CR 7751 in Devine, a renovated home on 3.62 acres">
+    <div class="example-body">
+      <div class="sec-title">Real Example</div>
+      <h2>A USDA eligible home in Devine</h2>
+      <div class="where">181 CR 7751 · $284,600 · 3.62 acres</div>
+      <p>Fully renovated 2 bed, 2.5 bath. Horse friendly property. About 45 minutes to San Antonio. The address comes back <strong>Eligible</strong> on the USDA map (location check only).</p>
+      <div class="math">
+        <div><b>$2,846</b><span>1% fee, can roll in</span></div>
+        <div><b>$287,446</b><span>Loan with the fee in</span></div>
+        <div><b>~$84/mo</b><span>Annual fee, year one</span></div>
+      </div>
+      <p class="note">Your lender gives the real numbers. Buyer to verify eligibility.</p>
+    </div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Do You Qualify?</div>
-  <h3>Location</h3>
-  <p>Property must be in a USDA-eligible area. Many SA suburbs qualify including: <strong>Schertz, Cibolo, Converse, Selma, Universal City, Marion, Floresville, Pleasanton, Castroville, Lytle, Natalia, Poteet, Devine</strong> and more. Check the USDA eligibility map at usda.gov.</p>
-  <h3>Income</h3>
-  <p>Income limits vary by county and household size. Guaranteed loan = moderate income. Direct loan = very low income. Check current limits at usda.gov.</p>
-  <h3>Credit</h3>
-  <p>No hard minimum — lenders typically want 640+. Manual underwriting available for lower scores.</p>
-</div>
+  <div class="sec quiz" id="quiz">
+    <div class="sec-title">Could USDA Work for Me?</div>
+    <p class="q">1. Will this be your primary home?</p>
+    <div class="opts" data-q="q1">
+      <button type="button" data-v="yes">Yes</button>
+      <button type="button" data-v="no">No</button>
+    </div>
+    <p class="q">2. Can the address pass the USDA map check?</p>
+    <div class="opts" data-q="q2">
+      <button type="button" data-v="yes">Yes</button>
+      <button type="button" data-v="unsure">Not sure yet</button>
+    </div>
+    <p class="q">3. Is the income of everyone in the home at or under the limit?</p>
+    <div class="opts" data-q="q3">
+      <button type="button" data-v="yes">Yes</button>
+      <button type="button" data-v="unsure">Not sure</button>
+      <button type="button" data-v="no">No</button>
+    </div>
+    <div class="result" id="quiz-result" hidden></div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">How to Get Started</div>
-  <ol style="margin-left:18px">
-    <li style="margin-bottom:6px">Check your location at the USDA eligibility map (usda.gov)</li>
-    <li style="margin-bottom:6px">Verify your income qualifies for your area and household size</li>
-    <li style="margin-bottom:6px">Get pre-approved through a USDA-approved lender</li>
-    <li style="margin-bottom:6px">Find eligible properties in qualifying areas</li>
-    <li style="margin-bottom:6px">Work with your agent to submit an offer</li>
-  </ol>
-</div>
+  <details>
+    <summary>What it costs</summary>
+    <ul>
+      <li>1% upfront fee, and you can roll it into the loan</li>
+      <li>0.35% annual fee, paid monthly, for the life of the loan (instead of PMI)</li>
+      <li>Seller can pay up to 6% toward closing costs</li>
+      <li>Closing costs roll in only if the home appraises above the price</li>
+      <li>Fees above apply Oct 1, 2026 to Sept 30, 2027</li>
+    </ul>
+  </details>
 
-<div class="flag">
-  <p><strong>Great for:</strong> Buyers in SA suburbs with limited savings, first-time buyers, buyers looking outside the Loop 410 / 1604 corridors, anyone who wants space to grow a garden or live rurally without giving up proximity to SA.</p>
-</div>
+  <details>
+    <summary>Two types of USDA loans</summary>
+    <ul>
+      <li><strong>Guaranteed:</strong> private lender, USDA backs it. Most buyers use this.</li>
+      <li><strong>Direct:</strong> USDA makes the loan. Rate 5.875% as of Dec 1, 2026. Help can go as low as 1%.</li>
+    </ul>
+  </details>
 
-<div class="cta">
-  <p>Questions about USDA eligibility in your area? Let's talk.</p>
-  <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
-</div>
+  <details>
+    <summary>Income, debts and land</summary>
+    <ul>
+      <li>Every adult in the home counts, even if they are not on the loan</li>
+      <li>Ask a lender to run your adjusted income before you rule yourself out</li>
+      <li>Debt guideline: 29% housing, 41% all debts</li>
+      <li>No acreage limit. Gardens and animals are fine. An income business is not</li>
+    </ul>
+  </details>
 
-<div style="text-align:center;margin-top:16px;font-size:11px;color:#9a8a78">
-  Chris Drawdy · That Gardening Realtor · eXp Realty<br>
-  chris@getrealtytx.com · GetRealtyTX.com
+  <div class="cta">
+    <p>Questions about USDA in your area? Let's talk.</p>
+    <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
+  </div>
+
+  <div class="foot">
+    Chris Drawdy · That Gardening Realtor · eXp Realty<br>
+    chris@getrealtytx.com · GetRealtyTX.com<br>
+    Facts checked Dec 1, 2026 from rd.usda.gov. Not financial advice. Buyer to verify eligibility and work with a USDA approved lender. Equal Housing Opportunity.
+  </div>
 </div>
-</div>
+<script>
+(function(){
+  var answers={};
+  var box=document.getElementById('quiz-result');
+  document.querySelectorAll('.opts').forEach(function(group){
+    group.addEventListener('click',function(e){
+      var btn=e.target.closest('button');
+      if(!btn) return;
+      group.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed','false')});
+      btn.setAttribute('aria-pressed','true');
+      answers[group.getAttribute('data-q')]=btn.getAttribute('data-v');
+      if(!(answers.q1&&answers.q2&&answers.q3)) return;
+      var html;
+      if(answers.q1==='no'){
+        html='<p>USDA is for a primary home only. Let\'s look at other loan options together.</p>';
+      } else if(answers.q3==='no'){
+        html='<p>The income limit may be a hurdle. A lender can still run the adjusted number, or we can look at other loans. Buyer to verify eligibility.</p>';
+      } else {
+        html='<p>This could be a fit. Let\'s talk, and a USDA approved lender can run the real numbers. Buyer to verify eligibility.</p>';
+        if(answers.q2==='unsure') html+='<p style="margin-top:8px"><a class="btn" href="https://eligibility.sc.egov.usda.gov" target="_blank" rel="noopener">Check an address on the USDA map</a></p>';
+      }
+      box.innerHTML=html;
+      box.hidden=false;
+      box.className='result show';
+    });
+  });
+})();
+</script>
 </body>
 </html>
