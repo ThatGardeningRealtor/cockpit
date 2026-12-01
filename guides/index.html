@@ -20,46 +20,12 @@ a{color:#2E7D32}
 .stat span{display:block;font-size:11px;font-weight:600;color:#7A6A58;line-height:1.35}
 .sec{background:#fff;border-radius:12px;padding:18px 16px;margin-top:14px}
 .sec-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#6B8E6E;margin-bottom:12px}
-.cards{display:grid;grid-template-columns:1fr;gap:10px}
-.card{border:1px solid #efe6d8;border-radius:12px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
-.icon{width:44px;height:44px;border-radius:50%;background:#e8f5e4;color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
-.card h3{font-size:15px;font-weight:800;margin:2px 0 4px}
-.card p{font-size:13px;color:#4a3828;line-height:1.5}
-.chip{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:10px;font-weight:800;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
 .btn{display:inline-block;background:#2E7D32;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;margin-top:8px}
-.timeline{list-style:none}
-.timeline li{display:grid;grid-template-columns:36px 1fr;gap:12px;position:relative;padding-bottom:14px}
-.timeline li:last-child{padding-bottom:0}
-.timeline li:not(:last-child):before{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:#d7e6d6}
-.num{width:36px;height:36px;border-radius:50%;background:#2E4A30;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
-.timeline strong{display:block;font-size:14px;margin-top:8px;line-height:1.3}
-.timeline span{display:block;font-size:12px;color:#7A6A58;margin-top:2px}
-details{background:#fff;border-radius:12px;margin-top:10px;padding:4px 16px}
-details summary{cursor:pointer;font-size:14px;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
-details summary::-webkit-details-marker{display:none}
-details summary:after{content:"+";color:#2E7D32;font-size:20px;font-weight:700;line-height:1}
-details[open] summary:after{content:"×"}
-details p,details li{font-size:13px;color:#4a3828;line-height:1.55;margin-bottom:8px}
-details ul{margin:0 0 8px 18px}
 .note{font-size:11px;color:#7A6A58;line-height:1.5}
 .cta{background:#1E1208;border-radius:12px;padding:20px;text-align:center;margin-top:14px}
 .cta p{color:#B8D8B0;font-size:13px;margin-bottom:10px}
 .cta a{display:inline-block;background:#2E7D32;color:white;padding:12px 24px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
 .foot{text-align:center;margin-top:16px;font-size:11px;color:#9a8a78;line-height:1.6}
-@media (min-width:700px){
-  .hero{padding:40px 24px 48px;text-align:left}
-  .hero h1{font-size:36px}
-  .hero p{margin:0;font-size:16px;max-width:480px}
-  .wrap{padding:20px 24px 36px}
-  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
-  .stat b{font-size:24px}
-  .cards{grid-template-columns:1fr 1fr}
-  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
-  .timeline li{display:grid;grid-template-columns:36px 1fr;align-items:center;padding:8px 0}
-  .timeline li:before{display:none}
-  .num{margin:0}
-  .timeline strong{margin-top:0}
-}
 .nav{background:#1E1208;padding:10px 16px;display:flex;justify-content:space-between;align-items:center}
 .nav-brand{color:#fff;font-weight:800;text-decoration:none;font-size:14px}
 .nav-cta{color:#fff;font-weight:700;text-decoration:none;font-size:13px}
@@ -71,9 +37,23 @@ details ul{margin:0 0 8px 18px}
 .guide-sub{font-size:12px;color:#7A6A58;line-height:1.45}
 .guide-badge{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:10px;font-weight:800;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
 .guide-arrow{color:#2E7D32;font-size:22px;margin-left:auto}
+.mini-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.mini-links a{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:12px;font-weight:800;text-decoration:none;border-radius:8px;padding:6px 10px}
+details.more{background:#fff;border-radius:12px;margin-top:14px;padding:4px 16px;border:1px solid #efe6d8}
+details.more summary{cursor:pointer;font-size:15px;font-weight:800;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:after{content:"+";color:#2E7D32;font-size:22px;font-weight:700;line-height:1}
+details.more[open] summary:after{content:"×"}
+details.more .hint{font-size:12px;font-weight:600;color:#7A6A58;display:block;margin-top:2px}
+details.more .guide-grid{padding-bottom:16px}
 @media (min-width:700px){
+  .hero{padding:40px 24px 48px;text-align:left}
+  .hero h1{font-size:36px}
+  .hero p{margin:0;font-size:16px;max-width:480px}
+  .wrap{padding:20px 24px 36px}
+  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
+  .stat b{font-size:24px}
   .guide-grid{grid-template-columns:1fr 1fr}
-  .hero{padding:40px 24px 48px}
 }
 </style>
 </head>
@@ -85,7 +65,7 @@ details ul{margin:0 0 8px 18px}
 <div class="hero">
   <div class="hdr-badge">That Gardening Realtor · San Antonio TX</div>
   <h1>Home Buyer Guides</h1>
-  <p>Loan programs and buyer resources, in plain words. Free, no pressure.</p>
+  <p>Start with the one that fits. Everything else is one tap away.</p>
 </div>
 <div class="wrap">
   <div class="stats">
@@ -96,20 +76,55 @@ details ul{margin:0 0 8px 18px}
   </div>
 
   <div class="sec">
-    <div class="sec-title">Start Here</div>
+    <div class="sec-title">Choose a starting point</div>
     <div class="guide-grid">
+      <a class="guide-card" href="usda-buyers-guide.html">
+        <div class="guide-icon">🌾</div>
+        <div>
+          <div class="guide-title">USDA zero down</div>
+          <div class="guide-sub">Zero down in eligible areas around San Antonio</div>
+        </div>
+        <div class="guide-arrow">›</div>
+      </a>
+      <a class="guide-card" href="va-buyers-guide.html">
+        <div class="guide-icon">🎖</div>
+        <div>
+          <div class="guide-title">VA loans</div>
+          <div class="guide-sub">Zero down, no PMI. For veterans and military</div>
+        </div>
+        <div class="guide-arrow">›</div>
+      </a>
       <a class="guide-card" href="first-time-homebuyer-guide.html">
         <div class="guide-icon">🔑</div>
         <div>
-          <div class="guide-title">First Time Home Buyer Guide <span class="guide-badge">Start Here</span></div>
+          <div class="guide-title">First time buyers <span class="guide-badge">Start Here</span></div>
           <div class="guide-sub">Credit, down payments and a simple roadmap</div>
         </div>
         <div class="guide-arrow">›</div>
       </a>
+      <a class="guide-card" href="down-payment-assistance.html">
+        <div class="guide-icon">💰</div>
+        <div>
+          <div class="guide-title">Down payment help</div>
+          <div class="guide-sub">TSAHC, SETH, City HIP and TDHCA programs</div>
+        </div>
+        <div class="guide-arrow">›</div>
+      </a>
+      <div class="guide-card">
+        <div class="guide-icon">🏞️</div>
+        <div>
+          <div class="guide-title">Land and VLB</div>
+          <div class="guide-sub">Rural land, plus Texas veteran land, home and improvement loans</div>
+          <div class="mini-links">
+            <a href="texas-vlb-veterans-land-board-guide.html">VLB guide ›</a>
+            <a href="land-buyers-guide.html">Land buyer guide ›</a>
+          </div>
+        </div>
+      </div>
       <a class="guide-card" href="loan-programs.html">
         <div class="guide-icon">📋</div>
         <div>
-          <div class="guide-title">All Loan Programs</div>
+          <div class="guide-title">All loan programs</div>
           <div class="guide-sub">VA, USDA, FHA, conventional and Texas help</div>
         </div>
         <div class="guide-arrow">›</div>
@@ -117,30 +132,16 @@ details ul{margin:0 0 8px 18px}
     </div>
   </div>
 
-  <div class="sec">
-    <div class="sec-title">Zero Down and Help With Costs</div>
+  <details class="more">
+    <summary>
+      <span>More guides<span class="hint">VA renovation, assumable loans, teacher, physician and ITIN</span></span>
+    </summary>
     <div class="guide-grid">
-      <a class="guide-card" href="va-buyers-guide.html">
-        <div class="guide-icon">🎖</div>
+      <a class="guide-card" href="va-renovation-loan-guide.html">
+        <div class="guide-icon">🔨</div>
         <div>
-          <div class="guide-title">VA Home Buyer Guide</div>
-          <div class="guide-sub">Zero down, no PMI. For veterans and military</div>
-        </div>
-        <div class="guide-arrow">›</div>
-      </a>
-      <a class="guide-card" href="usda-buyers-guide.html">
-        <div class="guide-icon">🌾</div>
-        <div>
-          <div class="guide-title">USDA Home Buyer Guide</div>
-          <div class="guide-sub">Zero down in eligible areas around San Antonio</div>
-        </div>
-        <div class="guide-arrow">›</div>
-      </a>
-      <a class="guide-card" href="down-payment-assistance.html">
-        <div class="guide-icon">💰</div>
-        <div>
-          <div class="guide-title">Down Payment Assistance Guide</div>
-          <div class="guide-sub">TSAHC, SETH, City HIP and TDHCA programs</div>
+          <div class="guide-title">VA Renovation Loan <span class="guide-badge">Hidden Gem</span></div>
+          <div class="guide-sub">Buy and repair with zero down, for VA buyers</div>
         </div>
         <div class="guide-arrow">›</div>
       </a>
@@ -152,42 +153,6 @@ details ul{margin:0 0 8px 18px}
         </div>
         <div class="guide-arrow">›</div>
       </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-title">Veteran, Land and Repair</div>
-    <div class="guide-grid">
-      <a class="guide-card" href="va-renovation-loan-guide.html">
-        <div class="guide-icon">🔨</div>
-        <div>
-          <div class="guide-title">VA Renovation Loan <span class="guide-badge">Hidden Gem</span></div>
-          <div class="guide-sub">Buy and repair with zero down, for VA buyers</div>
-        </div>
-        <div class="guide-arrow">›</div>
-      </a>
-      <a class="guide-card" href="texas-vlb-veterans-land-board-guide.html">
-        <div class="guide-icon">⭐</div>
-        <div>
-          <div class="guide-title">Texas Veterans Land Board (VLB) <span class="guide-badge">Texas Only</span></div>
-          <div class="guide-sub">Home, land (1+ acre) and improvement loans</div>
-        </div>
-        <div class="guide-arrow">›</div>
-      </a>
-      <a class="guide-card" href="land-buyers-guide.html">
-        <div class="guide-icon">🏞️</div>
-        <div>
-          <div class="guide-title">Land Buyer Guide <span class="guide-badge">South Texas</span></div>
-          <div class="guide-sub">Utilities, access and financing for rural land</div>
-        </div>
-        <div class="guide-arrow">›</div>
-      </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-title">Specialty Programs</div>
-    <div class="guide-grid">
       <a class="guide-card" href="loan-programs.html#physician">
         <div class="guide-icon">🩺</div>
         <div>
@@ -213,7 +178,7 @@ details ul{margin:0 0 8px 18px}
         <div class="guide-arrow">›</div>
       </a>
     </div>
-  </div>
+  </details>
 
   <div class="cta">
     <p>Not sure which program fits your situation? Most buyers qualify for more than they think. Let's find out.</p>
