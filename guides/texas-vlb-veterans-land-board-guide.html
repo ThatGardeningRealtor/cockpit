@@ -2,105 +2,149 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Texas Veterans Land Board Guide | That Gardening Realtor</title>
-<meta name="description" content="Texas veterans have access to three separate loan programs most never use. The Texas VLB offers below-market rates on homes, land, and home improvements — stacked together.">
 <style>
-  :root{--soil:#1E1208;--moss:#3D6B35;--moss-lt:#EBF2E8;--cream:#F5EFE4;--muted:#7A6A58;--border:#D9CFC0;--sky:#4A7FA5;--gold:#B8860B;--gold-lt:#FBF5E0}
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:#fff;color:var(--soil);font-size:13px;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .page{max-width:760px;margin:0 auto;padding:48px 48px 64px}
-  .header{border-bottom:3px solid var(--moss);padding-bottom:20px;margin-bottom:32px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
-  .brand-mark{display:flex;align-items:center;gap:10px}
-  .brand-icon{width:44px;height:44px;background:var(--moss);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
-  .brand-name{font-family:Georgia,serif;font-size:15px;font-weight:bold;color:var(--soil);line-height:1.2}
-  .brand-sub{font-size:10px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
-  .header-right{text-align:right;font-size:10px;color:var(--muted);line-height:1.6}
-  .doc-title{margin-bottom:28px}
-  .doc-title h1{font-size:22px;font-weight:bold;color:var(--soil);line-height:1.25;margin-bottom:4px}
-  .doc-title .subtitle{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-  .aha-box{background:var(--gold-lt);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;padding:16px 20px;margin-bottom:28px;font-size:12.5px;line-height:1.7}
-  .aha-box strong{color:var(--gold)}
-  .context-box{background:var(--moss-lt);border-left:4px solid var(--moss);border-radius:0 8px 8px 0;padding:16px 20px;margin-bottom:28px;font-size:12.5px;color:var(--soil);line-height:1.7}
-  .section-label{font-size:9px;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);margin-bottom:6px}
-  h2{font-size:15px;font-weight:bold;color:var(--soil);margin-bottom:10px;line-height:1.3}
-  h3{font-size:13px;font-weight:bold;color:var(--moss);margin-bottom:6px}
-  p{margin-bottom:12px}
-  .section{margin-bottom:28px}
-  .divider{border:none;border-top:1px solid var(--border);margin:24px 0}
-  .program-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:20px}
-  .prog-card{background:var(--moss-lt);border:1px solid #C4DAC0;border-radius:8px;padding:14px;text-align:center}
-  .prog-icon{font-size:24px;margin-bottom:6px}
-  .prog-title{font-size:12px;font-weight:bold;color:var(--soil);margin-bottom:4px}
-  .prog-detail{font-size:11px;color:var(--muted);line-height:1.5}
-  .tip{background:var(--gold-lt);border-left:3px solid var(--gold);padding:10px 14px;border-radius:0 6px 6px 0;font-size:11.5px;margin-bottom:12px}
-  .cta{background:var(--soil);color:var(--cream);border-radius:10px;padding:24px 28px;margin-top:36px}
-  .cta h3{color:#fff;font-size:15px;margin-bottom:8px}
-  .cta p{color:#B8D0A0;font-size:12px;margin-bottom:4px}
-  .cta .contact{color:#fff;font-size:13px;font-weight:bold;margin-top:12px}
-  @media(max-width:600px){.page{padding:24px 20px 48px}.program-grid{grid-template-columns:1fr}.header{flex-direction:column;align-items:flex-start}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F0EBE1;color:#1a1008}
+img{max-width:100%;display:block}
+a{color:#2E7D32}
+.hero{background:#1E1208;color:#fff;padding:28px 16px 36px;text-align:center}
+.hdr-badge{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8FB892;margin-bottom:8px}
+.hero h1{font-size:26px;font-weight:900;line-height:1.15;margin-bottom:8px}
+.hero p{font-size:14px;color:#B8D8B0;line-height:1.5;max-width:440px;margin:0 auto}
+.wrap{max-width:920px;margin:0 auto;padding:16px 16px 28px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-22px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:12px;padding:16px 10px 14px;text-align:center;box-shadow:0 6px 18px rgba(30,18,8,.08)}
+.stat b{display:block;font-size:22px;font-weight:900;color:#2E7D32;line-height:1.1;margin-bottom:4px}
+.stat span{display:block;font-size:11px;font-weight:600;color:#7A6A58;line-height:1.35}
+.sec{background:#fff;border-radius:12px;padding:18px 16px;margin-top:14px}
+.sec-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#6B8E6E;margin-bottom:12px}
+.cards{display:grid;grid-template-columns:1fr;gap:10px}
+.card{border:1px solid #efe6d8;border-radius:12px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.icon{width:44px;height:44px;border-radius:50%;background:#e8f5e4;color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+.card h3{font-size:15px;font-weight:800;margin:2px 0 4px}
+.card p{font-size:13px;color:#4a3828;line-height:1.5}
+.chip{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:10px;font-weight:800;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.btn{display:inline-block;background:#2E7D32;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;margin-top:8px}
+.timeline{list-style:none}
+.timeline li{display:grid;grid-template-columns:36px 1fr;gap:12px;position:relative;padding-bottom:14px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:#d7e6d6}
+.num{width:36px;height:36px;border-radius:50%;background:#2E4A30;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.timeline strong{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.timeline span{display:block;font-size:12px;color:#7A6A58;margin-top:2px}
+details{background:#fff;border-radius:12px;margin-top:10px;padding:4px 16px}
+details summary{cursor:pointer;font-size:14px;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";color:#2E7D32;font-size:20px;font-weight:700;line-height:1}
+details[open] summary:after{content:"×"}
+details p,details li{font-size:13px;color:#4a3828;line-height:1.55;margin-bottom:8px}
+details ul{margin:0 0 8px 18px}
+.note{font-size:11px;color:#7A6A58;line-height:1.5}
+.cta{background:#1E1208;border-radius:12px;padding:20px;text-align:center;margin-top:14px}
+.cta p{color:#B8D8B0;font-size:13px;margin-bottom:10px}
+.cta a{display:inline-block;background:#2E7D32;color:white;padding:12px 24px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+.foot{text-align:center;margin-top:16px;font-size:11px;color:#9a8a78;line-height:1.6}
+@media (min-width:700px){
+  .hero{padding:40px 24px 48px;text-align:left}
+  .hero h1{font-size:36px}
+  .hero p{margin:0;font-size:16px;max-width:480px}
+  .wrap{padding:20px 24px 36px}
+  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
+  .stat b{font-size:24px}
+  .cards{grid-template-columns:1fr 1fr}
+  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+  .timeline li{display:grid;grid-template-columns:36px 1fr;align-items:center;padding:8px 0}
+  .timeline li:before{display:none}
+  .num{margin:0}
+  .timeline strong{margin-top:0}
+}
+.topbar{background:#1E1208;color:#B8D8B0;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;flex-wrap:wrap}
+.topbar .brand-name{color:#fff;font-weight:800}
+.topbar .header-right{text-align:right;color:#fff;font-weight:700;line-height:1.4}
+.cta h3{color:#fff;font-size:15px;margin-bottom:8px}
+.cta p{color:#B8D8B0;font-size:13px;margin-bottom:8px}
+.cta .contact{color:#fff;font-size:13px;font-weight:bold;margin-top:12px}
+@media (min-width:700px){
+  .hero{padding:40px 24px 48px}
+}
 </style>
 </head>
 <body>
-<div class="page">
-  <div class="header">
-    <div class="brand-mark">
-      <div class="brand-icon">🌱</div>
-      <div><div class="brand-name">That Gardening Realtor</div><div class="brand-sub">Chris Drawdy · eXp Realty · San Antonio TX</div></div>
+<div class="topbar">
+  <div>
+    <div class="brand-name">That Gardening Realtor</div>
+    <div>Chris Drawdy · eXp Realty · San Antonio TX</div>
+  </div>
+  <div class="header-right">210-942-0487<br>chris.drawdy@exprealty.com</div>
+</div>
+<div class="hero">
+  <div class="hdr-badge">Texas Veterans Only</div>
+  <h1>Texas Veterans Land Board</h1>
+  <p>Three state programs most Texas veterans never use, on top of the federal VA loan.</p>
+</div>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>$832,750</b><span>VLB home loan limit</span></div>
+    <div class="stat"><b>1 net acre</b><span>Land loan minimum</span></div>
+    <div class="stat"><b>$200,000</b><span>Land loan max, 5% down</span></div>
+    <div class="stat"><b>$50,000</b><span>Home improvement loan</span></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">The Three Programs</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">1</div>
+        <div>
+          <h3>VLB Home Loan</h3>
+          <p>Below market interest rate. Up to $832,750. 30 year term. Works statewide.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">2</div>
+        <div>
+          <h3>VLB Land Loan</h3>
+          <p>At least 1 net acre. Up to $200,000 (up to $275,000 for two eligible veteran spouses). Minimum 5% down. 30 year term.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">3</div>
+        <div>
+          <h3>Home Improvement Loan</h3>
+          <p>Up to $50,000 at a below market rate. Fix, update or improve your current home.</p>
+        </div>
+      </div>
     </div>
-    <div class="header-right">210-942-0487<br>chris.drawdy@exprealty.com</div>
   </div>
 
-  <div class="doc-title">
-    <h1>Texas Veterans Land Board — Three Programs Most Texas Veterans Never Use</h1>
-    <div class="subtitle">Home loans · Land loans · Home improvement loans · All at below-market rates · Texas veterans only</div>
+  <div class="sec">
+    <div class="sec-title">Who Qualifies</div>
+    <p style="font-size:13px;color:#4a3828;line-height:1.55">You must be a Texas resident who served in the US Armed Forces (Army, Navy, Air Force, Marines, Coast Guard, Space Force, National Guard or Reserve). Active duty members also qualify, with no minimum service time. Veterans generally need an honorable or general discharge. Surviving spouses of eligible veterans may also qualify. Check at vlb.texas.gov.</p>
   </div>
 
-  <div class="aha-box"><strong>The "I didn't know that was an option" moment:</strong> If you served in the US military and live in Texas, the state has three separate loan programs reserved specifically for you — all at below-market interest rates. Most Texas veterans never use them because nobody told them they exist. The VA loan is federal. The Texas VLB programs are on top of that.</div>
-
-  <div class="context-box">The Texas Veterans Land Board (VLB) is a state agency managed by the Texas General Land Office. It has been lending to Texas veterans since 1946. These programs are separate from federal VA benefits and can be used alongside them. A Texas veteran can potentially use a federal VA loan AND a VLB loan simultaneously for different properties.</div>
-
-  <hr class="divider">
-
-  <div class="section">
-    <div class="section-label">The Three Programs</div>
-    <h2>What the VLB Actually Offers</h2>
-    <div class="program-grid">
-      <div class="prog-card"><div class="prog-icon">🏠</div><div class="prog-title">VLB Home Loan</div><div class="prog-detail">Below-market interest rate. Up to $726,200. 30-year term. Works statewide.</div></div>
-      <div class="prog-card"><div class="prog-icon">🏞️</div><div class="prog-title">VLB Land Loan</div><div class="prog-detail">5+ acres minimum. Below-market rate. 30-year term. Only land loan program at this rate in Texas.</div></div>
-      <div class="prog-card"><div class="prog-icon">🔨</div><div class="prog-title">Home Improvement Loan</div><div class="prog-detail">Up to $50,000. Below-market rate. Fix, update, or improve your current home.</div></div>
-    </div>
-
-    <div class="tip"><strong>The stack nobody talks about:</strong> A Texas veteran can combine the VLB Land Loan + VLB Home Improvement Loan to buy rural land and then improve it — two separate VLB loans running simultaneously.</div>
+  <div class="sec">
+    <div class="sec-title">How It Works</div>
+    <ol class="timeline">
+      <li><div class="num">1</div><div><strong>Check eligibility</strong><span>vlb.texas.gov has the official tool</span></div></li>
+      <li><div class="num">2</div><div><strong>Apply</strong><span>Through the VLB or a VLB approved lender</span></div></li>
+      <li><div class="num">3</div><div><strong>Credit, income and appraisal</strong><span>No VA Certificate of Eligibility needed</span></div></li>
+      <li><div class="num">4</div><div><strong>Close</strong><span>About 30 to 45 days, like a standard loan</span></div></li>
+    </ol>
   </div>
 
-  <hr class="divider">
+  <details>
+    <summary>Why the land loan matters in South Texas</summary>
+    <p>Many conventional lenders want 15% to 20% down on raw land, often on a 15 year term. The VLB land loan is a 30 year term at a below market rate, with 5% down. For Texas veterans looking at recreational land or rural acreage in Medina, Atascosa, McMullen or nearby counties, it is often the best fit.</p>
+    <p>Minimum: 1 net acre, in Texas. Max loan $200,000 with at least 5% down. Check current terms at glo.texas.gov.</p>
+  </details>
 
-  <div class="section">
-    <div class="section-label">Who Qualifies</div>
-    <h2>Eligibility Requirements</h2>
-    <p>You must be a Texas resident who served in the US Armed Forces — Army, Navy, Air Force, Marines, Coast Guard, Space Force, National Guard, or Reserve. Active duty members also qualify. There is no minimum service requirement for active duty. For veterans, you generally need an honorable or general discharge.</p>
-    <p>Surviving spouses of eligible veterans may also qualify. The VLB website has a full eligibility check tool at <strong>vlb.texas.gov</strong>.</p>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section">
-    <div class="section-label">The Land Loan</div>
-    <h2>Why This Matters for Land Buyers in South Texas</h2>
-    <p>Conventional lenders won't finance raw rural land at reasonable rates. Capital Farm Credit and Texas Farm Credit typically require 15-20% down on 15-year terms. The VLB land loan offers a 30-year term at a below-market rate — and only requires 5% down.</p>
-    <p>For Texas veterans looking at recreational land, hunting properties, or rural acreage in Medina, Atascosa, McMullen, or surrounding counties, the VLB land loan is often the best financing available — and almost nobody uses it.</p>
-    <p><strong>Minimum:</strong> 5 acres. The property must be in Texas. There is no maximum acreage limit.</p>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section">
-    <div class="section-label">How to Use It</div>
-    <h2>Getting Started</h2>
-    <p>Apply directly through the VLB at vlb.texas.gov or through a VLB-approved lender. The process is similar to a conventional mortgage — credit check, income verification, appraisal. The VLB does not require a VA Certificate of Eligibility because it is a state program with its own eligibility determination.</p>
-    <p>Processing typically takes 30-45 days, similar to a standard mortgage. The VLB works with a network of approved lenders who handle the origination.</p>
-  </div>
+  <details>
+    <summary>You can stack these</summary>
+    <p>A Texas veteran can combine a VLB land loan and a VLB home improvement loan to buy rural land and then improve it, as two separate VLB loans at the same time.</p>
+    <p>These are state programs, separate from federal VA benefits, and can be used alongside them. A veteran can potentially use a federal VA loan and a VLB loan at the same time for different properties.</p>
+  </details>
 
   <div class="cta">
     <h3>Texas Veteran? Let's Make Sure You're Using Every Benefit Available.</h3>

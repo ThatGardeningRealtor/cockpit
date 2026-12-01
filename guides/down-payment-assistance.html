@@ -1,131 +1,193 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Down Payment Assistance — San Antonio — That Gardening Realtor</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Down Payment Assistance | That Gardening Realtor</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F0EBE1;color:#1a1008}
-.hdr{background:linear-gradient(135deg,#1E1208,#2E4A30);padding:28px 20px 24px;color:white;text-align:center}
+img{max-width:100%;display:block}
+a{color:#2E7D32}
+.hero{background:#1E1208;color:#fff;padding:28px 16px 36px;text-align:center}
 .hdr-badge{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8FB892;margin-bottom:8px}
-.hdr-title{font-size:26px;font-weight:900;color:white;margin-bottom:6px}
-.hdr-sub{font-size:13px;color:#B8D8B0;line-height:1.6}
-.wrap{max-width:680px;margin:0 auto;padding:20px 16px}
-.sec{background:white;border-radius:12px;padding:18px;margin-bottom:14px}
+.hero h1{font-size:26px;font-weight:900;line-height:1.15;margin-bottom:8px}
+.hero p{font-size:14px;color:#B8D8B0;line-height:1.5;max-width:440px;margin:0 auto}
+.wrap{max-width:920px;margin:0 auto;padding:16px 16px 28px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-22px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:12px;padding:16px 10px 14px;text-align:center;box-shadow:0 6px 18px rgba(30,18,8,.08)}
+.stat b{display:block;font-size:22px;font-weight:900;color:#2E7D32;line-height:1.1;margin-bottom:4px}
+.stat span{display:block;font-size:11px;font-weight:600;color:#7A6A58;line-height:1.35}
+.sec{background:#fff;border-radius:12px;padding:18px 16px;margin-top:14px}
 .sec-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#6B8E6E;margin-bottom:12px}
-h3{font-size:14px;font-weight:800;color:#1a1008;margin:14px 0 6px}
-h3:first-child{margin-top:0}
-p{font-size:13px;color:#4a3828;line-height:1.7;margin-bottom:8px}
-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:8px}
-th{background:#2E4A30;color:white;padding:8px 10px;text-align:left;font-weight:700;font-size:11px}
-td{padding:8px 10px;border-bottom:1px solid #f0ebe1;vertical-align:top;line-height:1.5}
-tr:last-child td{border-bottom:none}
-td:first-child{font-weight:700;color:#1a1008}
-.highlight{background:#e8f5e4;border-radius:10px;padding:14px;margin-bottom:12px;border-left:4px solid #2E7D32}
-.highlight strong{color:#1a1008;font-size:14px}
-.highlight p{margin:4px 0 0;font-size:13px;color:#2E4A30}
-.org-row{padding:12px 0;border-bottom:1px solid #f0ebe1;display:flex;gap:10px;align-items:flex-start}
-.org-row:last-child{border-bottom:none}
-.org-name{font-weight:700;font-size:13px;color:#1a1008;margin-bottom:2px}
-.org-detail{font-size:12px;color:#7A6A58}
-.org-phone{font-size:12px;color:#2E7D32;font-weight:600}
+.cards{display:grid;grid-template-columns:1fr;gap:10px}
+.card{border:1px solid #efe6d8;border-radius:12px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.icon{width:44px;height:44px;border-radius:50%;background:#e8f5e4;color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+.card h3{font-size:15px;font-weight:800;margin:2px 0 4px}
+.card p{font-size:13px;color:#4a3828;line-height:1.5}
+.chip{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:10px;font-weight:800;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.btn{display:inline-block;background:#2E7D32;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;margin-top:8px}
+.timeline{list-style:none}
+.timeline li{display:grid;grid-template-columns:36px 1fr;gap:12px;position:relative;padding-bottom:14px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:#d7e6d6}
+.num{width:36px;height:36px;border-radius:50%;background:#2E4A30;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.timeline strong{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.timeline span{display:block;font-size:12px;color:#7A6A58;margin-top:2px}
+details{background:#fff;border-radius:12px;margin-top:10px;padding:4px 16px}
+details summary{cursor:pointer;font-size:14px;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";color:#2E7D32;font-size:20px;font-weight:700;line-height:1}
+details[open] summary:after{content:"×"}
+details p,details li{font-size:13px;color:#4a3828;line-height:1.55;margin-bottom:8px}
+details ul{margin:0 0 8px 18px}
+.note{font-size:11px;color:#7A6A58;line-height:1.5}
 .cta{background:#1E1208;border-radius:12px;padding:20px;text-align:center;margin-top:14px}
 .cta p{color:#B8D8B0;font-size:13px;margin-bottom:10px}
 .cta a{display:inline-block;background:#2E7D32;color:white;padding:12px 24px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+.foot{text-align:center;margin-top:16px;font-size:11px;color:#9a8a78;line-height:1.6}
+@media (min-width:700px){
+  .hero{padding:40px 24px 48px;text-align:left}
+  .hero h1{font-size:36px}
+  .hero p{margin:0;font-size:16px;max-width:480px}
+  .wrap{padding:20px 24px 36px}
+  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
+  .stat b{font-size:24px}
+  .cards{grid-template-columns:1fr 1fr}
+  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+  .timeline li{display:grid;grid-template-columns:36px 1fr;align-items:center;padding:8px 0}
+  .timeline li:before{display:none}
+  .num{margin:0}
+  .timeline strong{margin-top:0}
+}
+.org{padding:10px 0;border-bottom:1px solid #f0ebe1}
+.org:last-child{border-bottom:none}
+.org b{display:block;font-size:13px}
+.org span{display:block;font-size:12px;color:#7A6A58;line-height:1.45}
 </style>
 </head>
 <body>
-<div class="hdr">
-  <div class="hdr-badge">San Antonio · Bexar County · First-Time Buyers</div>
-  <div class="hdr-title">🌱 Down Payment Assistance</div>
-  <div class="hdr-sub">Programs that help San Antonio buyers get into a home<br>with little or no money down.</div>
+<div class="hero">
+  <div class="hdr-badge">San Antonio · Bexar County</div>
+  <h1>Down Payment Assistance</h1>
+  <p>Programs that help you buy a home with little or no money down.</p>
 </div>
 <div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>Up to 5%</b><span>TSAHC, statewide</span></div>
+    <div class="stat"><b>2% to 5%</b><span>TDHCA My First Texas Home</span></div>
+    <div class="stat"><b>Up to $30K</b><span>HIP 80, city limits only</span></div>
+    <div class="stat"><b>$177,800</b><span>SETH income limit, Bexar and Medina</span></div>
+  </div>
 
-<div class="highlight">
-  <strong>Did you know?</strong>
-  <p>San Antonio and Bexar County have programs that can give you up to $30,000 toward buying a home — and some don't need to be repaid.</p>
-</div>
-
-<div class="sec">
-  <div class="sec-title">Down Payment Assistance Programs</div>
-  <table>
-    <tr><th>Program</th><th>Amount</th><th>Notes</th></tr>
-    <tr><td>TSAHC</td><td>3–5% grant</td><td>Does NOT need to be repaid. Income-eligible TX buyers. tsahc.org</td></tr>
-    <tr><td>SETH GoldStar</td><td>Up to 6% + closing costs</td><td>No income cap in Bexar County. Can be combined with FHA/VA/USDA. sethfc.com</td></tr>
-    <tr><td>City of SA HAP</td><td>Up to $30,000</td><td>Income limits apply. For SA city limits only. sanantonio.gov/nhsd · 210-207-5910</td></tr>
-    <tr><td>VA Loan</td><td>Zero down</td><td>For veterans and active military. No down payment required. See VA guide.</td></tr>
-    <tr><td>USDA Loan</td><td>Zero down</td><td>For eligible suburban/rural areas around SA. See USDA guide.</td></tr>
-  </table>
-</div>
-
-<div class="sec">
-  <div class="sec-title">Rental Assistance &amp; Community Resources</div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">City of SA — Neighborhood &amp; Housing Services</div>
-      <div class="org-detail">Various housing assistance programs</div>
-      <div class="org-phone">210-207-5910</div>
+  <div class="sec">
+    <div class="sec-title">Which Help Fits Where?</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">1</div>
+        <div>
+          <h3>Inside SA city limits</h3>
+          <p>HIP 80 (up to $30,000) and HIP 120 (up to $15,000). City limits only.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">2</div>
+        <div>
+          <h3>Bexar County</h3>
+          <p>SETH GoldStar can help, with income limits now in place. TSAHC and TDHCA work here too.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">3</div>
+        <div>
+          <h3>Anywhere in Texas</h3>
+          <p>TSAHC and TDHCA My First Texas Home. VA and USDA can mean zero down for buyers who qualify.</p>
+        </div>
+      </div>
     </div>
   </div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">SAMministries</div>
-      <div class="org-detail">Prevents homelessness through rental assistance</div>
-      <div class="org-phone">210-340-0302</div>
-    </div>
-  </div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">San Antonio Catholic Charities</div>
-      <div class="org-detail">Various assistance including rental programs</div>
-      <div class="org-phone">210-226-6178</div>
-    </div>
-  </div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">Society of St. Vincent de Paul</div>
-      <div class="org-detail">Financial assistance for low-income families</div>
-      <div class="org-phone">210-220-2463</div>
-    </div>
-  </div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">United Way of SA &amp; Bexar County</div>
-      <div class="org-detail">Connects you to local resources</div>
-      <div class="org-phone">210-352-7000</div>
-    </div>
-  </div>
-  <div class="org-row">
-    <div>
-      <div class="org-name">211 Texas</div>
-      <div class="org-detail">Comprehensive portal for all local assistance programs</div>
-      <div class="org-phone">Call or text: 211</div>
-    </div>
-  </div>
-</div>
 
-<div class="sec">
-  <div class="sec-title">How to Apply for Assistance</div>
-  <p>When contacting any of these programs, have the following ready:</p>
-  <ul style="margin-left:18px;margin-top:6px">
-    <li style="font-size:13px;color:#4a3828;line-height:2">Proof of income (pay stubs, award letters)</li>
-    <li style="font-size:13px;color:#4a3828;line-height:2">Government-issued ID</li>
-    <li style="font-size:13px;color:#4a3828;line-height:2">Rental agreement or mortgage statement</li>
-    <li style="font-size:13px;color:#4a3828;line-height:2">Any notices from landlord or lender</li>
-  </ul>
-  <p style="margin-top:10px;color:#856404;font-weight:600;font-size:12px">Apply early — funds are limited and demand is high.</p>
-</div>
+  <div class="sec">
+    <div class="sec-title">The Programs</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">5%</div>
+        <div>
+          <h3>TSAHC</h3>
+          <p>Up to 5% of the loan. 620+ credit. Statewide.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">TX</div>
+        <div>
+          <h3>TDHCA My First Texas Home</h3>
+          <p>2% to 5% for first time buyers. 800-792-1119</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">S</div>
+        <div>
+          <h3>SETH GoldStar</h3>
+          <p>Forgivable second lien. 640+ credit. Income limits apply.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">SA</div>
+        <div>
+          <h3>City of SA HIP 80 and HIP 120</h3>
+          <p>HIP 80 up to $30,000. HIP 120 up to $15,000. City limits only. 210-207-5910</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">VA</div>
+        <div>
+          <h3>VA Loan</h3>
+          <p>Zero down for eligible veterans and active military.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">US</div>
+        <div>
+          <h3>USDA Loan</h3>
+          <p>Zero down in eligible areas. Limit $122,800 for 1 to 4 people in the home. <a href="usda-buyers-guide.html">USDA guide</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div class="cta">
-  <p>Ready to find out what you qualify for? I can help connect you with the right programs and lenders.</p>
-  <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
-</div>
+  <details>
+    <summary>How to apply, and the fine print</summary>
+    <p>Have these ready: proof of income, a government issued ID, your rental agreement or mortgage statement, and any notices from a landlord or lender. Apply early. Funds are limited and demand is high.</p>
+    <ul>
+      <li>TSAHC: grant or 3 year forgivable second lien. Income limits by county. Works with FHA, VA, USDA and conventional.</li>
+      <li>TDHCA: a homebuyer class is required. Income and price limits apply. welcomehome.tdhca.texas.gov</li>
+      <li>SETH: homebuyer class required. Limit $177,800 in Bexar and Medina, effective Oct 15, 2026. Ask for the current %.</li>
+      <li>HIP 80: $1,000 to $30,000, forgiven over 5 to 10 years. Income limit $80,500 for 4 people in the home. Price limit $260,000 existing. 8 hour class and $500 earnest money required.</li>
+      <li>HIP 120: $1,000 to $15,000, 75% forgiven over 10 years. Price limit $301,700.</li>
+    </ul>
+  </details>
 
-<div style="text-align:center;margin-top:16px;font-size:11px;color:#9a8a78">
-  Chris Drawdy · That Gardening Realtor · eXp Realty<br>
-  chris@getrealtytx.com · GetRealtyTX.com
-</div>
+  <details>
+    <summary>Rental and community resources</summary>
+    <div class="org"><b>City of SA, Neighborhood and Housing Services</b><span>Housing assistance programs<br>210-207-5910</span></div>
+    <div class="org"><b>SAMministries</b><span>Rental assistance<br>210-340-0302</span></div>
+    <div class="org"><b>San Antonio Catholic Charities</b><span>Assistance including rental programs<br>210-226-6178</span></div>
+    <div class="org"><b>Society of St. Vincent de Paul</b><span>Financial help for people with lower incomes<br>210-220-2463</span></div>
+    <div class="org"><b>United Way of SA and Bexar County</b><span>Connects you to local resources<br>210-352-7000</span></div>
+    <div class="org"><b>211 Texas</b><span>Portal for local assistance programs<br>Call or text: 211</span></div>
+  </details>
+
+  <p style="font-size:11px;color:#7A6A58;margin:14px 0 10px">Facts checked Dec 1, 2026. Funding is first come, first served and limits change. Buyer to verify eligibility with an approved lender.</p>
+
+  <div class="cta">
+    <p>Ready to find out what you qualify for? I can help connect you with the right programs and lenders.</p>
+    <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
+  </div>
+
+  <div style="text-align:center;margin-top:16px;font-size:11px;color:#9a8a78">
+    Chris Drawdy · That Gardening Realtor · eXp Realty<br>
+    chris@getrealtytx.com · GetRealtyTX.com
+  </div>
 </div>
 </body>
 </html>

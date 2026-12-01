@@ -1,96 +1,240 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Loan Programs Quick Reference — That Gardening Realtor</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan Programs Guide | That Gardening Realtor</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F0EBE1;color:#1a1008}
-.hdr{background:linear-gradient(135deg,#1E1208,#2E4A30);padding:28px 20px 24px;color:white;text-align:center}
+img{max-width:100%;display:block}
+a{color:#2E7D32}
+.hero{background:#1E1208;color:#fff;padding:28px 16px 36px;text-align:center}
 .hdr-badge{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8FB892;margin-bottom:8px}
-.hdr-title{font-size:26px;font-weight:900;color:white;margin-bottom:6px}
-.hdr-sub{font-size:13px;color:#B8D8B0;line-height:1.6}
-.wrap{max-width:680px;margin:0 auto;padding:20px 16px}
-.sec{background:white;border-radius:12px;padding:18px;margin-bottom:14px}
+.hero h1{font-size:26px;font-weight:900;line-height:1.15;margin-bottom:8px}
+.hero p{font-size:14px;color:#B8D8B0;line-height:1.5;max-width:440px;margin:0 auto}
+.wrap{max-width:920px;margin:0 auto;padding:16px 16px 28px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-22px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:12px;padding:16px 10px 14px;text-align:center;box-shadow:0 6px 18px rgba(30,18,8,.08)}
+.stat b{display:block;font-size:22px;font-weight:900;color:#2E7D32;line-height:1.1;margin-bottom:4px}
+.stat span{display:block;font-size:11px;font-weight:600;color:#7A6A58;line-height:1.35}
+.sec{background:#fff;border-radius:12px;padding:18px 16px;margin-top:14px}
 .sec-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#6B8E6E;margin-bottom:12px}
-table{width:100%;border-collapse:collapse;font-size:12px}
-th{background:#2E4A30;color:white;padding:8px 10px;text-align:left;font-weight:700;font-size:11px}
-td{padding:8px 10px;border-bottom:1px solid #f0ebe1;vertical-align:top;line-height:1.5}
-tr:last-child td{border-bottom:none}
-td:first-child{font-weight:700;color:#1a1008;white-space:nowrap}
-.chip{display:inline-block;padding:2px 8px;border-radius:8px;font-size:10px;font-weight:700}
-.chip-green{background:#e8f5e4;color:#2E7D32}
-.chip-gold{background:#fff8e1;color:#856404}
+.cards{display:grid;grid-template-columns:1fr;gap:10px}
+.card{border:1px solid #efe6d8;border-radius:12px;padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.icon{width:44px;height:44px;border-radius:50%;background:#e8f5e4;color:#2E7D32;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+.card h3{font-size:15px;font-weight:800;margin:2px 0 4px}
+.card p{font-size:13px;color:#4a3828;line-height:1.5}
+.chip{display:inline-block;background:#e8f5e4;color:#2E7D32;font-size:10px;font-weight:800;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.btn{display:inline-block;background:#2E7D32;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;margin-top:8px}
+.timeline{list-style:none}
+.timeline li{display:grid;grid-template-columns:36px 1fr;gap:12px;position:relative;padding-bottom:14px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;left:17px;top:36px;bottom:0;width:2px;background:#d7e6d6}
+.num{width:36px;height:36px;border-radius:50%;background:#2E4A30;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.timeline strong{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.timeline span{display:block;font-size:12px;color:#7A6A58;margin-top:2px}
+details{background:#fff;border-radius:12px;margin-top:10px;padding:4px 16px}
+details summary{cursor:pointer;font-size:14px;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";color:#2E7D32;font-size:20px;font-weight:700;line-height:1}
+details[open] summary:after{content:"×"}
+details p,details li{font-size:13px;color:#4a3828;line-height:1.55;margin-bottom:8px}
+details ul{margin:0 0 8px 18px}
+.note{font-size:11px;color:#7A6A58;line-height:1.5}
 .cta{background:#1E1208;border-radius:12px;padding:20px;text-align:center;margin-top:14px}
 .cta p{color:#B8D8B0;font-size:13px;margin-bottom:10px}
 .cta a{display:inline-block;background:#2E7D32;color:white;padding:12px 24px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
+.foot{text-align:center;margin-top:16px;font-size:11px;color:#9a8a78;line-height:1.6}
+@media (min-width:700px){
+  .hero{padding:40px 24px 48px;text-align:left}
+  .hero h1{font-size:36px}
+  .hero p{margin:0;font-size:16px;max-width:480px}
+  .wrap{padding:20px 24px 36px}
+  .stats{grid-template-columns:repeat(4,1fr);margin-top:-28px}
+  .stat b{font-size:24px}
+  .cards{grid-template-columns:1fr 1fr}
+  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+  .timeline li{display:grid;grid-template-columns:36px 1fr;align-items:center;padding:8px 0}
+  .timeline li:before{display:none}
+  .num{margin:0}
+  .timeline strong{margin-top:0}
+}
 </style>
 </head>
 <body>
-<div class="hdr">
+<div class="hero">
   <div class="hdr-badge">San Antonio · Bexar County</div>
-  <div class="hdr-title">🌱 Loan Programs Guide</div>
-  <div class="hdr-sub">Every home loan option available to San Antonio buyers.<br>Zero down, low down, and specialty programs.</div>
+  <h1>Loan Programs Guide</h1>
+  <p>Every home loan option for San Antonio buyers, in plain words.</p>
 </div>
 <div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>$0 down</b><span>VA and USDA, if you qualify</span></div>
+    <div class="stat"><b>3.5%</b><span>FHA down payment, 580+ credit</span></div>
+    <div class="stat"><b>3%</b><span>Conventional 97, usually 620+</span></div>
+    <div class="stat"><b>Up to $30K</b><span>City HIP 80, city limits only</span></div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Zero Down Options</div>
-  <table>
-    <tr><th>Program</th><th>Who It's For</th><th>Key Notes</th></tr>
-    <tr><td>VA Loan <span class="chip chip-green">0% Down</span></td><td>Veterans, active military, Guard/Reserve, surviving spouses</td><td>No PMI · lifetime benefit · assumable · seller pays up to 4% closing costs</td></tr>
-    <tr><td>USDA Guaranteed <span class="chip chip-green">0% Down</span></td><td>Buyers in eligible suburban/rural areas</td><td>Income limits apply · check USDA eligibility map · many SA suburbs qualify</td></tr>
-    <tr><td>USDA Direct <span class="chip chip-green">0% Down</span></td><td>Very low-income buyers</td><td>USDA funds directly · 5.00% fixed rate</td></tr>
-  </table>
-</div>
+  <div class="sec">
+    <div class="sec-title">Zero Down</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">VA</div>
+        <div>
+          <h3>VA Loan <span class="chip">0% down</span></h3>
+          <p>For veterans, active military, Guard and Reserve, and surviving spouses. No PMI. Seller can pay normal closing costs plus up to 4% in concessions.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">US</div>
+        <div>
+          <h3>USDA Guaranteed <span class="chip">0% down</span></h3>
+          <p>$122,800 limit for 1 to 4 people in the home, $162,100 for 5 to 8. 1% fee can be financed, plus a 0.35% annual fee.</p>
+          <a class="btn" href="usda-buyers-guide.html">USDA guide</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">D</div>
+        <div>
+          <h3>USDA Direct <span class="chip">0% down</span></h3>
+          <p>USDA makes the loan. Rate 5.875% as of Dec 1, 2026. Payment help can lower it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Low Down Payment Options</div>
-  <table>
-    <tr><th>Program</th><th>Down Payment</th><th>Key Notes</th></tr>
-    <tr><td>FHA</td><td>3.5% (580+ credit)</td><td>MIP required · accepts disability/retirement income · gift funds ok</td></tr>
-    <tr><td>Conventional 97</td><td>3%</td><td>Strong credit (740+) · no MIP at 20%+ equity · lower long-term cost</td></tr>
-    <tr><td>TSAHC <span class="chip chip-gold">Grant</span></td><td>0–3% grant</td><td>Does NOT need to be repaid · income-eligible TX buyers · tsahc.org</td></tr>
-    <tr><td>SETH GoldStar <span class="chip chip-gold">DPA</span></td><td>Up to 6% + closing costs</td><td>No income cap in Bexar County · sethfc.com</td></tr>
-    <tr><td>City of SA HAP <span class="chip chip-gold">Up to $30K</span></td><td>Up to $30,000</td><td>Income-eligible SA buyers · sanantonio.gov/nhsd</td></tr>
-  </table>
-</div>
+  <div class="sec">
+    <div class="sec-title">Low Down Payment</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">3.5</div>
+        <div>
+          <h3>FHA</h3>
+          <p>3.5% down with 580+ credit. MIP required. Gift funds ok.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">3%</div>
+        <div>
+          <h3>Conventional 97</h3>
+          <p>3% down, usually 620+ credit. PMI can come off at 20% equity.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Specialty Programs</div>
-  <table>
-    <tr><th>Program</th><th>What It Does</th></tr>
-    <tr><td>VA One Time Close Construction</td><td>Buy land + build in one loan. No payments during construction. Must use VA-approved builder.</td></tr>
-    <tr><td>VA Renovation Loan</td><td>Buy + repair in one loan. Up to $50–75K repairs. Must complete in 120 days.</td></tr>
-    <tr><td>VA IRRRL</td><td>Streamline refi for existing VA buyers. No appraisal, no credit check. Roll closing costs in.</td></tr>
-    <tr><td>VA Assumable</td><td>Anyone can assume a VA loan and lock in the seller's rate. Huge value when seller has a low rate.</td></tr>
-    <tr><td>Owner Finance</td><td>Seller carries the note. Good for buyers who cannot qualify conventional. Flexible terms.</td></tr>
-  </table>
-</div>
+  <div class="sec">
+    <div class="sec-title">Help With the Down Payment</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">5%</div>
+        <div>
+          <h3>TSAHC</h3>
+          <p>Up to 5% of the loan, grant or forgivable second lien. 620+ credit. Works with FHA, VA, USDA and conventional.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">TX</div>
+        <div>
+          <h3>TDHCA My First Texas Home</h3>
+          <p>2% to 5% of the loan for first time buyers (veterans exempt). 620+ credit and a homebuyer class. Works with FHA, VA and USDA.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">S</div>
+        <div>
+          <h3>SETH GoldStar</h3>
+          <p>Forgivable second lien. 640+ credit. Income limit $177,800 in Bexar and Medina (Oct 15, 2026). Ask your lender for the current %.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">SA</div>
+        <div>
+          <h3>City of SA HIP</h3>
+          <p>HIP 80: up to $30,000. HIP 120: up to $15,000. Inside SA city limits only.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<div class="sec">
-  <div class="sec-title">Income Types That Qualify</div>
-  <table>
-    <tr><th>Income Type</th><th>Programs That Accept It</th></tr>
-    <tr><td>W-2 employment</td><td>All programs</td></tr>
-    <tr><td>Self-employment (2yr tax returns)</td><td>All programs</td></tr>
-    <tr><td>Military retirement</td><td>VA · FHA · Conventional</td></tr>
-    <tr><td>Social Security / Disability</td><td>FHA · VA · Conventional</td></tr>
-    <tr><td>BAH (housing allowance)</td><td>VA — grossed up 25% by lenders</td></tr>
-    <tr><td>Rental income</td><td>Conventional · VA (75% of gross)</td></tr>
-    <tr><td>Pension / Retirement</td><td>All programs</td></tr>
-  </table>
-</div>
+  <div class="sec" id="teacher">
+    <div class="sec-title">Teacher and First Responder</div>
+    <div class="card">
+      <div class="icon" aria-hidden="true">T</div>
+      <div>
+        <h3>TSAHC Homes for Texas Heroes</h3>
+        <p>For teachers, fire, EMS, police, corrections officers and veterans. Up to 5% help, 620+ credit. tsahc.org</p>
+      </div>
+    </div>
+  </div>
 
-<div class="cta">
-  <p>Not sure which program fits your situation? Let's find out together.</p>
-  <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
-</div>
+  <div class="sec" id="physician">
+    <div class="sec-title">Physician / Professional Loan</div>
+    <div class="card">
+      <div class="icon" aria-hidden="true">P</div>
+      <div>
+        <h3>Lender professional loans</h3>
+        <p>Lender products for licensed doctors, dentists, vets, pharmacists, PAs and NPs. Terms vary. Ask a lender before you count on one.</p>
+      </div>
+    </div>
+  </div>
 
-<div style="text-align:center;margin-top:16px;font-size:11px;color:#9a8a78">
-  Chris Drawdy · That Gardening Realtor · eXp Realty<br>
-  chris@getrealtytx.com · GetRealtyTX.com
-</div>
+  <div class="sec" id="itin">
+    <div class="sec-title">ITIN / Non Traditional Borrower Loan</div>
+    <div class="card">
+      <div class="icon" aria-hidden="true">I</div>
+      <div>
+        <h3>ITIN and bank statement loans</h3>
+        <p>Lender loans for ITIN filers and some self employed buyers. Not FHA, VA or USDA. Plan on a larger down payment. Compare lenders.</p>
+      </div>
+    </div>
+  </div>
+
+  <details>
+    <summary>Down payment help, the fine print</summary>
+    <ul>
+      <li>TSAHC: grant or 3 year forgivable second lien. Income limits by county. tsahc.org</li>
+      <li>TDHCA My First Texas Home: welcomehome.tdhca.texas.gov. Income and price limits apply.</li>
+      <li>SETH GoldStar: homebuyer class required. Ask for the current %. sethfc.com</li>
+      <li>HIP 80: $1,000 to $30,000, forgiven over 5 to 10 years. Income limit $80,500 for 4 people in the home. Price limit $260,000 for an existing home.</li>
+      <li>HIP 120: $1,000 to $15,000, 75% forgiven over 10 years. Price limit $301,700. sa.gov (HIP)</li>
+      <li>Conventional 97 usually needs at least one first time buyer, or HomeReady / Home Possible.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Specialty programs</summary>
+    <ul>
+      <li><strong>VA One Time Close:</strong> buy land and build in one loan. No payments during construction. Must use a VA approved builder.</li>
+      <li><strong>VA Renovation:</strong> buy and repair in one loan. Repair caps vary (often $50,000 to $75,000). Must finish in 120 days. Confirm current caps with a lender.</li>
+      <li><strong>VA IRRRL:</strong> streamline refinance for existing VA borrowers. Often no appraisal and lighter paperwork (lenders vary). Closing costs can roll in.</li>
+      <li><strong>VA assumable:</strong> a qualified buyer can assume a VA loan with lender and VA approval and keep the seller's rate. The seller's entitlement stays tied up unless a veteran buyer substitutes theirs.</li>
+      <li><strong>Owner finance:</strong> the seller carries the note. Flexible terms, for buyers who cannot use a conventional loan.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Income types that can work</summary>
+    <ul>
+      <li>W-2, self employment (2 years of tax returns), and pension or retirement: all programs</li>
+      <li>Military retirement, Social Security and disability: VA, FHA, conventional</li>
+      <li>BAH (housing allowance): VA, grossed up 25% by lenders</li>
+      <li>Rental income: conventional and VA (75% of gross)</li>
+    </ul>
+  </details>
+
+  <div class="flag note" style="background:#fff8e1;border-radius:10px;padding:12px 14px;margin-top:14px;border-left:4px solid #D4A847;font-size:11px;color:#7A6A58">Facts checked Dec 1, 2026. Programs, limits and funding change. Buyer to verify eligibility with an approved lender.</div>
+
+  <div class="cta">
+    <p>Not sure which program fits your situation? Let's find out together.</p>
+    <a href="tel:2102142673">📞 Call Chris — 210-214-2673</a>
+  </div>
+
+  <div style="text-align:center;margin-top:16px;font-size:11px;color:#9a8a78">
+    Chris Drawdy · That Gardening Realtor · eXp Realty<br>
+    chris@getrealtytx.com · GetRealtyTX.com
+  </div>
 </div>
 </body>
 </html>
