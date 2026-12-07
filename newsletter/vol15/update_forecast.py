@@ -256,7 +256,7 @@ def main() -> int:
     # Write a snippet for other scripts
     (DIR / "edit" / "forecast_block.html").parent.mkdir(exist_ok=True)
     (DIR / "edit" / "forecast_block.html").write_text(block + "\n")
-    for name in ("TGR-Garden-Edition-Vol15.html", "edit/stage_r11.html", "edit/stage_r10.html", "edit/stage_r9.html", "edit/stage_r8.html"):
+    for name in ("TGR-Garden-Edition-Vol15.html", "TGR-Garden-Edition-Vol15-newprice.html", "edit/stage_r12_fallback.html", "edit/stage_r12_newprice.html", "edit/stage_r11.html", "edit/stage_r10.html", "edit/stage_r9.html"):
         patch_file(DIR / name, block)
     return 0
 
