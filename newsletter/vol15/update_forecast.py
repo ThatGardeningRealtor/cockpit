@@ -22,8 +22,8 @@ DIR = Path(__file__).resolve().parent
 LAT, LON = 29.4241, -98.4936
 UA = "ThatGardeningRealtor/1.0 (chris@getrealtytx.com)"
 TZ = ZoneInfo("America/Chicago")
-# Newsletter week: Sunday Dec 6 through Saturday Dec 12, 2026
-WEEK_START = date(2026, 12, 6)
+# Newsletter week for the Tuesday Dec 8 send: Tuesday Dec 8 through Monday Dec 14, 2026
+WEEK_START = date(2026, 12, 8)
 WEEK_DAYS = 7
 
 def fetch(url: str) -> dict:
@@ -129,6 +129,11 @@ def rain_cell(row: dict) -> str:
         return ""
     return f"{row['pop']}% rain"
 
+def range_line() -> str:
+    a = WEEK_START
+    b = WEEK_START + timedelta(days=WEEK_DAYS - 1)
+    return f"{a.strftime('%A')}, {a.strftime('%B')}&nbsp;{a.day} through {b.strftime('%A')}, {b.strftime('%B')}&nbsp;{b.day}"
+
 def build_html(rows: list[dict], pulled: datetime) -> str:
     tips = [r["tip"] for r in rows if r.get("tip")]
     # one short tip line if any cold night shows up
@@ -171,7 +176,7 @@ def build_html(rows: list[dict], pulled: datetime) -> str:
         '<tr><td bgcolor="#f4f8ec" class="force-light-bg2" style="padding:18px 16px 16px 16px;border-radius:10px;">'
         '<p style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#6a8f2e;font-weight:700;margin:0 0 4px 0;text-align:center;">This Week</p>'
         '<p style="font-family:Arial,sans-serif;font-size:20px;font-weight:800;color:#1a2e10;margin:0 0 4px 0;line-height:1.25;text-align:center;">San Antonio Forecast</p>'
-        '<p style="font-size:13px;line-height:1.5;color:#7a7a72;margin:0 0 12px 0;text-align:center;">Sunday, December&nbsp;6 through Saturday, December&nbsp;12</p>'
+        '<p style="font-size:13px;line-height:1.5;color:#7a7a72;margin:0 0 12px 0;text-align:center;">' + range_line() + '</p>'
         '<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">'
         + "".join(day_rows)
         + "</table>"
@@ -251,7 +256,7 @@ def main() -> int:
     # Write a snippet for other scripts
     (DIR / "edit" / "forecast_block.html").parent.mkdir(exist_ok=True)
     (DIR / "edit" / "forecast_block.html").write_text(block + "\n")
-    for name in ("TGR-Garden-Edition-Vol15.html", "edit/stage_r10.html", "edit/stage_r9.html", "edit/stage_r8.html"):
+    for name in ("TGR-Garden-Edition-Vol15.html", "edit/stage_r11.html", "edit/stage_r10.html", "edit/stage_r9.html", "edit/stage_r8.html"):
         patch_file(DIR / name, block)
     return 0
 
