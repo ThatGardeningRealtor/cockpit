@@ -9,7 +9,8 @@ saves raw JSON to forecast_raw_YYYYMMDD.json, and rewrites the HTML between
 <!-- FORECAST START --> and <!-- FORECAST END --> in TGR-Garden-Edition-Vol15.html
 and in edit/stage_r9.html if those files exist.
 
-Does not invent days the NWS has not published yet. Those show as "forecast coming."
+Does not invent days the NWS has not published yet. Days with no data are left out
+of the table, and the heading range ends on the last day shown (Round 13).
 """
 from __future__ import annotations
 
@@ -129,9 +130,19 @@ def rain_cell(row: dict) -> str:
         return ""
     return f"{row['pop']}% rain"
 
-def range_line() -> str:
-    a = WEEK_START
-    b = WEEK_START + timedelta(days=WEEK_DAYS - 1)
+def drop_no_data(rows: list[dict]) -> list[dict]:
+    """Round 13: leave out any day the NWS has no numbers for (no high and no low),
+    so the table never shows a "forecast coming" row. The heading range then runs
+    from the first day shown to the last day shown."""
+    return [r for r in rows if not r.get("coming")]
+
+def range_line(rows: list[dict] | None = None) -> str:
+    if rows:
+        a = rows[0]["date"]
+        b = rows[-1]["date"]
+    else:
+        a = WEEK_START
+        b = WEEK_START + timedelta(days=WEEK_DAYS - 1)
     return f"{a.strftime('%A')}, {a.strftime('%B')}&nbsp;{a.day} through {b.strftime('%A')}, {b.strftime('%B')}&nbsp;{b.day}"
 
 def build_html(rows: list[dict], pulled: datetime) -> str:
@@ -176,7 +187,7 @@ def build_html(rows: list[dict], pulled: datetime) -> str:
         '<tr><td bgcolor="#f4f8ec" class="force-light-bg2" style="padding:18px 16px 16px 16px;border-radius:10px;">'
         '<p style="font-family:Arial,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#6a8f2e;font-weight:700;margin:0 0 4px 0;text-align:center;">This Week</p>'
         '<p style="font-family:Arial,sans-serif;font-size:20px;font-weight:800;color:#1a2e10;margin:0 0 4px 0;line-height:1.25;text-align:center;">San Antonio Forecast</p>'
-        '<p style="font-size:13px;line-height:1.5;color:#7a7a72;margin:0 0 12px 0;text-align:center;">' + range_line() + '</p>'
+        '<p style="font-size:13px;line-height:1.5;color:#7a7a72;margin:0 0 12px 0;text-align:center;">' + range_line(rows) + '</p>'
         '<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">'
         + "".join(day_rows)
         + "</table>"
@@ -250,7 +261,7 @@ def main() -> int:
     raw_path = DIR / f"forecast_raw_{stamp}.json"
     raw_path.write_text(json.dumps(data, indent=2))
     print("saved", raw_path)
-    rows = parse_week(data)
+    rows = drop_no_data(parse_week(data))
     print_table(rows, pulled)
     block = build_html(rows, pulled)
     # Write a snippet for other scripts
